@@ -145,8 +145,10 @@
 		}
 		.hero .lede { font-size: 1.28rem; line-height: 1.45; font-weight: 500; color: var(--ink); max-width: 24ch; }
 		.hero .sub { color: var(--muted); margin-top: 16px; max-width: 58ch; line-height: 1.75; }
-		.currently { margin-top: 24px; font-weight: 600; display: flex; align-items: center; gap: 9px; }
-		.currently .dot { width: 8px; height: 8px; border-radius: 50%; background: #16a34a; }
+		.currently { margin-top: 24px; font-weight: 600; }
+		.currently .current-row { display: flex; align-items: center; gap: 9px; }
+		.currently .dot { width: 8px; height: 8px; border-radius: 50%; background: #16a34a; flex: none; }
+		.currently .prev-row { margin-top: 4px; padding-left: 17px; color: var(--muted); font-weight: 500; }
 		.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 		.btn {
 			display: inline-block;
@@ -482,7 +484,10 @@
 							<div class="hero-photo"><img src="images/no_bg.jpeg" alt="Nikhil Lamba" /></div>
 						</div>
 						<p class="sub">I work on agentic AI, LLM systems, multi-agent platforms, and deep-learning systems — from research and experimentation to production. I also build useful web apps over weekends, ship them publicly on X, and share what I learn as an active open-source contributor in X.com's indie-hacking communities.</p>
-						<p class="currently"><span class="dot"></span>Recent: Founding AI Engineer @Adopt AI</p>
+						<div class="currently">
+							<div class="current-row"><span class="dot"></span><span>Recent: Sr. AI Engineer @Stealth Dev</span></div>
+							<div class="prev-row">Prev: Founding AI Engineer @Adopt AI</div>
+						</div>
 						<div class="hero-actions">
 							<a class="btn" href="#experience">View experience</a>
 							<a class="btn ghost" href="#work">Selected work</a>
